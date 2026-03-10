@@ -17,6 +17,10 @@ return new class extends Migration
             $table->string('facultad');
             $table->string('telefono');
             $table->string('correo');
+            $table->string('edad');
+
+            $table->foreignId('faculties_id')->constrained()->cascadeOnDelete();
+
             $table->timestamps();
         });
     }
